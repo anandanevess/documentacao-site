@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beauty Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Beauty Store</h1>
+
+  <nav>
+    <a href="#home">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section id="home">
+  <h2>Bem-vindo à Beauty Store</h2>
+  <p>Os melhores produtos de beleza para cuidar da sua pele e cabelo.</p>
+</section>
+
+<section id="produtos">
+  <h2>Nossos Produtos</h2>
+
+  <div class="container">
+
+    <div class="card">
+      <img src="https://picsum.photos/300/220?random=1" alt="Creme Facial">
+      <h3>Creme Facial</h3>
+      <p>R$ 39,90</p>
+      <button onclick="comprar('Creme Facial')">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/300/220?random=2" alt="Shampoo">
+      <h3>Shampoo Hidratante</h3>
+      <p>R$ 24,90</p>
+      <button onclick="comprar('Shampoo Hidratante')">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/300/220?random=3" alt="Perfume">
+      <h3>Perfume Floral</h3>
+      <p>R$ 79,90</p>
+      <button onclick="comprar('Perfume Floral')">Comprar</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+
+  <form onsubmit="enviarFormulario(event)">
+    <input type="text" placeholder="Nome" required>
+
+    <input type="email" placeholder="Email" required>
+
+    <textarea placeholder="Mensagem" rows="5" required></textarea>
+
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Beauty Store</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
